@@ -1,0 +1,25 @@
+id: faq-gifting
+topic: gifting
+kind: faq
+valid_from: 2026-03-01
+valid_to: null
+facts: {gift_days: 3}
+keywords:
+  en: [gift, gifting, send, friend list]
+  de: [geschenk, schenken, verschenken, freundesliste]
+  fr: [cadeau, offrir, liste d'amis]
+  nl: [cadeau, geschenk, schenken, vriendenlijst]
+title:
+  en: Gifting items to friends
+  de: Gegenstände an Freunde verschenken
+  fr: Offrir des objets à des amis
+  nl: Voorwerpen cadeau doen aan vrienden
+body:
+  en: |
+    You can send gifts to friends who have been on your friend list for at least {gift_days} days. Gifts cannot be returned once sent.
+  de: |
+    Geschenke können an Freunde gesendet werden, die seit mindestens {gift_days} Tagen auf Ihrer Freundesliste stehen. Gesendete Geschenke können nicht zurückgegeben werden.
+  fr: |
+    Vous pouvez offrir des cadeaux aux amis présents dans votre liste depuis au moins {gift_days} jours. Un cadeau envoyé ne peut pas être repris.
+  nl: |
+    U kunt cadeaus sturen naar vrienden die minstens {gift_days} dagen op uw vriendenlijst staan. Verstuurde cadeaus kunnen niet worden teruggenomen.

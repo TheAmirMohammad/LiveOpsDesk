@@ -1,0 +1,25 @@
+id: event-ember-rush
+topic: event_ember_rush
+kind: event
+valid_from: 2026-11-14
+valid_to: 2026-11-22
+facts: {bonus: 50}
+keywords:
+  en: [ember rush, event, weekend, bonus, dungeon, double]
+  de: [ember rush, event, wochenende, bonus, dungeon]
+  fr: [ruée des braises, ember rush, événement, week-end, bonus, donjon]
+  nl: [ember rush, evenement, weekend, bonus, dungeon]
+title:
+  en: Ember Rush event
+  de: Ember-Rush-Event
+  fr: Événement Ember Rush
+  nl: Ember Rush-evenement
+body:
+  en: |
+    The Ember Rush event runs from {valid_from} to {valid_to}. Dungeon runs give {bonus}% more Embers during the event.
+  de: |
+    Das Ember-Rush-Event läuft vom {valid_from} bis {valid_to}. Dungeon-Läufe geben während des Events {bonus}% mehr Embers.
+  fr: |
+    L'événement Ember Rush dure du {valid_from} au {valid_to}. Les parcours de donjon rapportent {bonus}% d'Embers en plus pendant l'événement.
+  nl: |
+    Het Ember Rush-evenement loopt van {valid_from} tot {valid_to}. Dungeonruns geven tijdens het evenement {bonus}% meer Embers.

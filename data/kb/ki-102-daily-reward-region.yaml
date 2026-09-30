@@ -1,0 +1,25 @@
+id: ki-102-daily-reward-region
+topic: ki_102
+kind: known_issue
+valid_from: 2026-11-10
+valid_to: null
+facts: {ticket: "KI-102"}
+keywords:
+  en: [daily reward, login reward, region, missing reward, known issue]
+  de: [tägliche belohnung, login-belohnung, region, fehlende belohnung, bekanntes problem]
+  fr: [récompense quotidienne, récompense de connexion, région, récompense manquante, problème connu]
+  nl: [dagelijkse beloning, inlogbeloning, regio, ontbrekende beloning, bekend probleem]
+title:
+  en: "Known issue {ticket}: daily reward after a region change"
+  de: "Bekanntes Problem {ticket}: tägliche Belohnung nach Regionswechsel"
+  fr: "Problème connu {ticket} : récompense quotidienne après un changement de région"
+  nl: "Bekend probleem {ticket}: dagelijkse beloning na regiowijziging"
+body:
+  en: |
+    Known issue {ticket}: players who changed their region may not receive the daily login reward. The team is working on a fix and will post an update here.
+  de: |
+    Bekanntes Problem {ticket}: Spieler, die ihre Region gewechselt haben, erhalten die tägliche Login-Belohnung möglicherweise nicht. Das Team arbeitet an einer Lösung und veröffentlicht hier ein Update.
+  fr: |
+    Problème connu {ticket} : les joueurs ayant changé de région peuvent ne pas recevoir la récompense de connexion quotidienne. L'équipe travaille sur un correctif et publiera une mise à jour ici.
+  nl: |
+    Bekend probleem {ticket}: spelers die van regio zijn veranderd, krijgen mogelijk de dagelijkse inlogbeloning niet. Het team werkt aan een oplossing en plaatst hier een update.

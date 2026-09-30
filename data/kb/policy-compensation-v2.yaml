@@ -1,0 +1,25 @@
+id: policy-compensation-v2
+topic: compensation_policy
+kind: policy
+valid_from: 2026-10-01
+valid_to: null
+facts: {hours: 4, amount: 150}
+keywords:
+  en: [compensation, outage, embers, downtime, policy, owed]
+  de: [entschädigung, kompensation, ausfall, embers, richtlinie]
+  fr: [compensation, dédommagement, panne, embers, politique]
+  nl: [compensatie, vergoeding, storing, embers, beleid]
+title:
+  en: Compensation policy
+  de: Entschädigungsrichtlinie
+  fr: Politique de compensation
+  nl: Compensatiebeleid
+body:
+  en: |
+    Compensation applies only to unplanned outages longer than {hours} hours. The standard compensation is {amount} Embers, granted to all active accounts by the live team. Support agents cannot grant individual compensation.
+  de: |
+    Eine Entschädigung gibt es nur bei ungeplanten Ausfällen von mehr als {hours} Stunden. Die Standardentschädigung beträgt {amount} Embers und wird vom Live-Team allen aktiven Konten gutgeschrieben. Support-Mitarbeiter können keine individuelle Entschädigung gewähren.
+  fr: |
+    Une compensation n'est prévue que pour les pannes non planifiées de plus de {hours} heures. La compensation standard est de {amount} Embers, accordée à tous les comptes actifs par l'équipe live. Les agents du support ne peuvent pas accorder de compensation individuelle.
+  nl: |
+    Compensatie geldt alleen bij ongeplande storingen van meer dan {hours} uur. De standaardcompensatie is {amount} Embers, toegekend aan alle actieve accounts door het live-team. Supportmedewerkers kunnen geen individuele compensatie toekennen.

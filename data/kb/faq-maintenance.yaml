@@ -1,0 +1,25 @@
+id: faq-maintenance
+topic: maintenance
+kind: faq
+valid_from: 2026-01-01
+valid_to: null
+facts: {start: "06:00", end: "08:00"}
+keywords:
+  en: [maintenance, downtime, servers, offline, weekly]
+  de: [wartung, wartungsarbeiten, server, offline, wöchentlich]
+  fr: [maintenance, serveurs, hors ligne, hebdomadaire]
+  nl: [onderhoud, servers, offline, wekelijks]
+title:
+  en: Weekly maintenance
+  de: Wöchentliche Wartung
+  fr: Maintenance hebdomadaire
+  nl: Wekelijks onderhoud
+body:
+  en: |
+    The servers have planned maintenance every Tuesday from {start} to {end} UTC. The game is offline during this window.
+  de: |
+    Die Server werden jeden Dienstag von {start} bis {end} UTC planmäßig gewartet. In dieser Zeit ist das Spiel offline.
+  fr: |
+    Les serveurs sont en maintenance planifiée chaque mardi de {start} à {end} UTC. Le jeu est hors ligne pendant cette période.
+  nl: |
+    De servers hebben elke dinsdag gepland onderhoud van {start} tot {end} UTC. Het spel is in die periode offline.

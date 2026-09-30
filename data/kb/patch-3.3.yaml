@@ -1,0 +1,25 @@
+id: patch-3.3
+topic: patch_3_3
+kind: patch_notes
+valid_from: 2026-10-05
+valid_to: null
+facts: {}
+keywords:
+  en: [patch 3.3, patch notes, update, changelog, dragon forge, crafting]
+  de: [patch 3.3, patchnotes, update, änderungen, dragon forge, handwerk]
+  fr: [patch 3.3, notes de patch, mise à jour, changements, dragon forge, artisanat]
+  nl: [patch 3.3, patchnotes, update, wijzigingen, dragon forge, ambacht]
+title:
+  en: Patch 3.3 notes
+  de: Patch-3.3-Notizen
+  fr: Notes du patch 3.3
+  nl: Patchnotes 3.3
+body:
+  en: |
+    Patch 3.3 was released on {valid_from}. It adds the Dragon Forge crafting station, the Harvest Moon Festival and cloud save improvements.
+  de: |
+    Patch 3.3 erschien am {valid_from}. Er fügt die Handwerksstation Dragon Forge, das Erntemond-Fest und Verbesserungen bei Cloud-Speicherständen hinzu.
+  fr: |
+    Le patch 3.3 est sorti le {valid_from}. Il ajoute la station d'artisanat Dragon Forge, le Festival de la Lune des moissons et des améliorations des sauvegardes cloud.
+  nl: |
+    Patch 3.3 verscheen op {valid_from}. Hij voegt het ambachtsstation Dragon Forge, het Oogstmaanfestival en verbeteringen aan cloudopslag toe.

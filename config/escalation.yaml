@@ -1,0 +1,45 @@
+# Escalation rules are configuration, not prompt text (ADR-0003).
+# Rules are checked in order; first match wins. Keywords match at word starts, accent-insensitive.
+#   handover_only       -> no knowledge-base content is returned, only a handover message
+#   answer_and_escalate -> the policy may be quoted, but the answer says nothing is granted
+confidence_threshold: 0.24
+
+rules:
+  - id: account_security
+    mode: handover_only
+    keywords:
+      en: [hacked, hack, stolen account, password, two-factor, 2fa, compromised, phishing, unauthorized login, someone logged, account locked, locked out]
+      de: [gehackt, hack, passwort, kennwort, zwei-faktor, 2fa, kompromittiert, phishing, unbefugt, konto gesperrt, ausgesperrt]
+      fr: [piraté, piratage, mot de passe, double authentification, 2fa, compromis, hameçonnage, phishing, compte volé, connexion non autorisée]
+      nl: [gehackt, hack, wachtwoord, tweestapsverificatie, 2fa, gecompromitteerd, phishing, gestolen account, ongeautoriseerd, buitengesloten]
+  - id: billing
+    mode: handover_only
+    keywords:
+      en: [charged, charge, refund, payment, invoice, chargeback, billing, credit card, paid twice, money back, receipt]
+      de: [abgebucht, abbuchung, erstattung, rückerstattung, zahlung, rechnung, kreditkarte, geld zurück, bezahlt, quittung]
+      fr: [remboursement, facturé, facturation, paiement, carte bancaire, débité, prélevé, argent, facture, reçu]
+      nl: [afgeschreven, terugbetaling, terugbetalen, restitutie, betaling, factuur, creditcard, geld terug, betaald, bonnetje]
+  - id: upset
+    mode: handover_only
+    keywords:
+      en: [scam, furious, angry, ridiculous, unacceptable, worst, terrible, sue, lawyer, disgusting, fed up]
+      de: [betrug, wütend, sauer, lächerlich, inakzeptabel, schlimmste, furchtbar, anwalt, unverschämt, abzocke]
+      fr: [arnaque, furieux, en colère, ridicule, inacceptable, pire, horrible, avocat, scandaleux, marre]
+      nl: [oplichting, woedend, boos, belachelijk, onacceptabel, slechtste, verschrikkelijk, advocaat, schandalig, zat]
+    exclamation_marks: 3      # three or more "!" also counts as upset
+    shouting_ratio: 0.7       # >70% uppercase letters in a message of 12+ letters
+  - id: compensation_request
+    mode: answer_and_escalate
+    keywords:
+      en: [compensation, compensate, make up for, free embers, owed]
+      de: [entschädigung, entschädigen, kompensation, kompensieren, gutschrift]
+      fr: [compensation, compenser, dédommagement, indemnis]
+      nl: [compensatie, compenseren, vergoeding, schadeloos]
+
+intents:
+  item_status:   # triggers the read-only account lookup when a player_id is supplied
+    keywords:
+      en: [where is my, my item, item missing, missing item, did not arrive, has not arrived, not received, purchase]
+      de: [wo ist mein, mein gegenstand, mein item, fehlt, nicht angekommen, nicht erhalten, kauf]
+      fr: [où est mon, mon objet, mon item, manque, pas arrivé, pas reçu, achat]
+      nl: [waar is mijn, mijn voorwerp, mijn item, ontbreekt, niet aangekomen, niet ontvangen, aankoop]

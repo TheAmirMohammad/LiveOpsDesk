@@ -1,0 +1,25 @@
+id: faq-cloud-saves
+topic: cloud_saves
+kind: faq
+valid_from: 2026-10-05
+valid_to: null
+facts: {sync_minutes: 5}
+keywords:
+  en: [cloud save, cloud saves, sync, progress, backup]
+  de: [cloud-speicherstand, cloud, synchronisieren, fortschritt, sicherung]
+  fr: [sauvegarde cloud, cloud, synchronisation, progression, sauvegarde]
+  nl: [cloudopslag, cloud, synchroniseren, voortgang, back-up]
+title:
+  en: Cloud saves
+  de: Cloud-Speicherstände
+  fr: Sauvegardes cloud
+  nl: Cloudopslag
+body:
+  en: |
+    Cloud saves sync every {sync_minutes} minutes while you are online. Close the game normally so the last sync can finish.
+  de: |
+    Cloud-Speicherstände werden alle {sync_minutes} Minuten synchronisiert, solange Sie online sind. Beenden Sie das Spiel normal, damit die letzte Synchronisierung abgeschlossen werden kann.
+  fr: |
+    Les sauvegardes cloud se synchronisent toutes les {sync_minutes} minutes lorsque vous êtes en ligne. Fermez le jeu normalement pour que la dernière synchronisation se termine.
+  nl: |
+    Cloudopslag synchroniseert elke {sync_minutes} minuten zolang u online bent. Sluit het spel normaal af zodat de laatste synchronisatie kan voltooien.

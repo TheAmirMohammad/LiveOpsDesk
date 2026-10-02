@@ -1,0 +1,33 @@
+id: faq-item-delivery
+topic: item_delivery
+kind: faq
+valid_from: 2026-01-01
+valid_to: null
+facts: {delivery_minutes: 15}
+keywords:
+  en: [item, purchase, delivery, missing, arrived, inventory, order, bought]
+  de: [gegenstand, kauf, lieferung, fehlt, angekommen, inventar, bestellung, gekauft, item]
+  fr: [objet, achat, livraison, manquant, arrivé, inventaire, commande, acheté, item]
+  nl: [voorwerp, aankoop, levering, ontbreekt, aangekomen, inventaris, bestelling, gekocht, item]
+title:
+  en: Where is my purchased item
+  de: Wo ist mein gekaufter Gegenstand
+  fr: Où est mon objet acheté
+  nl: Waar is mijn gekochte voorwerp
+body:
+  en: |
+    Purchased items normally arrive within {delivery_minutes} minutes. If an item has not arrived after {delivery_minutes} minutes, restart the game and open the Inventory tab.
+
+    If it is still missing, contact support with your order reference.
+  de: |
+    Gekaufte Gegenstände kommen normalerweise innerhalb von {delivery_minutes} Minuten an. Ist ein Gegenstand nach {delivery_minutes} Minuten nicht da, starten Sie das Spiel neu und öffnen Sie den Reiter Inventar.
+
+    Fehlt er weiterhin, wenden Sie sich mit Ihrer Bestellnummer an den Support.
+  fr: |
+    Les objets achetés arrivent normalement en {delivery_minutes} minutes. Si un objet n'est pas arrivé après {delivery_minutes} minutes, redémarrez le jeu et ouvrez l'onglet Inventaire.
+
+    S'il manque toujours, contactez le support avec votre référence de commande.
+  nl: |
+    Gekochte voorwerpen komen normaal binnen {delivery_minutes} minuten aan. Is een voorwerp na {delivery_minutes} minuten niet aangekomen, start het spel dan opnieuw en open het tabblad Inventaris.
+
+    Ontbreekt het nog steeds, neem dan contact op met de support met uw bestelreferentie.

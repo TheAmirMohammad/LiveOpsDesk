@@ -1,0 +1,25 @@
+id: event-harvest-moon
+topic: event_harvest_moon
+kind: event
+valid_from: 2026-10-20
+valid_to: 2026-11-03
+facts: {bonus: 25}
+keywords:
+  en: [harvest moon, festival, event, bonus, pumpkin]
+  de: [erntemond, fest, festival, event, bonus, kürbis]
+  fr: [lune des moissons, festival, événement, bonus, citrouille]
+  nl: [oogstmaan, festival, evenement, bonus, pompoen]
+title:
+  en: Harvest Moon Festival
+  de: Erntemond-Fest
+  fr: Festival de la Lune des moissons
+  nl: Oogstmaanfestival
+body:
+  en: |
+    The Harvest Moon Festival runs from {valid_from} to {valid_to}. During the festival, harvest quests give {bonus}% more Embers.
+  de: |
+    Das Erntemond-Fest läuft vom {valid_from} bis {valid_to}. Während des Festes geben Ernte-Quests {bonus}% mehr Embers.
+  fr: |
+    Le Festival de la Lune des moissons dure du {valid_from} au {valid_to}. Pendant le festival, les quêtes de récolte rapportent {bonus}% d'Embers en plus.
+  nl: |
+    Het Oogstmaanfestival loopt van {valid_from} tot {valid_to}. Tijdens het festival geven oogstquests {bonus}% meer Embers.

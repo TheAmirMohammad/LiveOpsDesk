@@ -1,0 +1,25 @@
+id: patch-3.4
+topic: patch_3_4
+kind: patch_notes
+valid_from: 2026-11-05
+valid_to: null
+facts: {}
+keywords:
+  en: [patch 3.4, patch notes, update, changelog, ranger, balance]
+  de: [patch 3.4, patchnotes, update, änderungen, waldläufer, balance]
+  fr: [patch 3.4, notes de patch, mise à jour, changements, rôdeur, équilibrage]
+  nl: [patch 3.4, patchnotes, update, wijzigingen, ranger, balans]
+title:
+  en: Patch 3.4 notes
+  de: Patch-3.4-Notizen
+  fr: Notes du patch 3.4
+  nl: Patchnotes 3.4
+body:
+  en: |
+    Patch 3.4 was released on {valid_from}. It fixes the Dragon Forge crash on console, adds the Ember Rush event and rebalances the Ranger class.
+  de: |
+    Patch 3.4 erschien am {valid_from}. Er behebt den Dragon-Forge-Absturz auf Konsole, fügt das Ember-Rush-Event hinzu und gleicht die Klasse Waldläufer neu aus.
+  fr: |
+    Le patch 3.4 est sorti le {valid_from}. Il corrige le plantage de la Dragon Forge sur console, ajoute l'événement Ember Rush et rééquilibre la classe Rôdeur.
+  nl: |
+    Patch 3.4 verscheen op {valid_from}. Hij verhelpt de crash van de Dragon Forge op console, voegt het Ember Rush-evenement toe en balanceert de klasse Ranger opnieuw.

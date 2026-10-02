@@ -1,0 +1,33 @@
+id: faq-crossplay
+topic: crossplay
+kind: faq
+valid_from: 2026-01-01
+valid_to: null
+facts: {}
+keywords:
+  en: [crossplay, cross-platform, friends, platform, console, pc]
+  de: [crossplay, plattformübergreifend, freunde, plattform, konsole, pc]
+  fr: [crossplay, multiplateforme, amis, plateforme, console, pc]
+  nl: [crossplay, platformoverschrijdend, vrienden, platform, console, pc]
+title:
+  en: Crossplay and friends
+  de: Crossplay und Freunde
+  fr: Crossplay et amis
+  nl: Crossplay en vrienden
+body:
+  en: |
+    Emberfall supports crossplay between PC, PlayStation and Xbox. Your progress belongs to your Emberfall account, not to the platform.
+
+    You can add friends from other platforms with their Emberfall ID.
+  de: |
+    Emberfall unterstützt Crossplay zwischen PC, PlayStation und Xbox. Ihr Fortschritt gehört zu Ihrem Emberfall-Konto, nicht zur Plattform.
+
+    Freunde von anderen Plattformen können Sie mit deren Emberfall-ID hinzufügen.
+  fr: |
+    Emberfall prend en charge le crossplay entre PC, PlayStation et Xbox. Votre progression est liée à votre compte Emberfall, pas à la plateforme.
+
+    Vous pouvez ajouter des amis d'autres plateformes avec leur identifiant Emberfall.
+  nl: |
+    Emberfall ondersteunt crossplay tussen pc, PlayStation en Xbox. Uw voortgang hoort bij uw Emberfall-account, niet bij het platform.
+
+    U kunt vrienden van andere platforms toevoegen met hun Emberfall-ID.

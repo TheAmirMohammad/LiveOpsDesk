@@ -1,0 +1,25 @@
+id: event-frostfall
+topic: event_frostfall
+kind: event
+valid_from: 2026-11-25
+valid_to: 2026-12-09
+facts: {level: 20}
+keywords:
+  en: [frostfall, festival, event, winter, ice dungeon, frostwing, skin]
+  de: [frostfall, fest, festival, event, winter, eisdungeon, frostwing, skin]
+  fr: [frostfall, festival, événement, hiver, donjon de glace, frostwing, skin]
+  nl: [frostfall, festival, evenement, winter, ijsdungeon, frostwing, skin]
+title:
+  en: Frostfall Festival
+  de: Frostfall-Fest
+  fr: Festival Frostfall
+  nl: Frostfall-festival
+body:
+  en: |
+    The Frostfall Festival runs from {valid_from} to {valid_to}. It adds a new ice dungeon for players of level {level} and above, and the limited Frostwing skin.
+  de: |
+    Das Frostfall-Fest läuft vom {valid_from} bis {valid_to}. Es bringt einen neuen Eisdungeon für Spieler ab Stufe {level} und den limitierten Frostwing-Skin.
+  fr: |
+    Le Festival Frostfall dure du {valid_from} au {valid_to}. Il ajoute un nouveau donjon de glace pour les joueurs de niveau {level} et plus, ainsi que le skin limité Frostwing.
+  nl: |
+    Het Frostfall-festival loopt van {valid_from} tot {valid_to}. Het voegt een nieuwe ijsdungeon toe voor spelers vanaf niveau {level} en de beperkte Frostwing-skin.

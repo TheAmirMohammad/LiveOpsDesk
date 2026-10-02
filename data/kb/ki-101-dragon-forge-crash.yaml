@@ -1,0 +1,25 @@
+id: ki-101-dragon-forge-crash
+topic: ki_101
+kind: known_issue
+valid_from: 2026-10-20
+valid_to: 2026-11-05
+facts: {ticket: "KI-101"}
+keywords:
+  en: [crash, dragon forge, console, known issue, freezes]
+  de: [absturz, dragon forge, drachenschmiede, konsole, bekanntes problem, stürzt]
+  fr: [plantage, forge du dragon, dragon forge, console, problème connu, plante]
+  nl: [crash, drakensmederij, dragon forge, console, bekend probleem, loopt vast]
+title:
+  en: "Known issue {ticket}: Dragon Forge crash on console"
+  de: "Bekanntes Problem {ticket}: Absturz der Dragon Forge auf Konsole"
+  fr: "Problème connu {ticket} : plantage de la Dragon Forge sur console"
+  nl: "Bekend probleem {ticket}: crash van de Dragon Forge op console"
+body:
+  en: |
+    Known issue {ticket}: the game could crash on console when opening the Dragon Forge. The fix ships with patch 3.4.
+  de: |
+    Bekanntes Problem {ticket}: Das Spiel konnte auf Konsole beim Öffnen der Dragon Forge abstürzen. Die Korrektur erscheint mit Patch 3.4.
+  fr: |
+    Problème connu {ticket} : le jeu pouvait planter sur console à l'ouverture de la Dragon Forge. Le correctif arrive avec le patch 3.4.
+  nl: |
+    Bekend probleem {ticket}: het spel kon op console crashen bij het openen van de Dragon Forge. De oplossing komt met patch 3.4.

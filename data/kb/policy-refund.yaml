@@ -1,0 +1,25 @@
+id: policy-refund
+topic: refund_policy
+kind: policy
+valid_from: 2026-01-01
+valid_to: null
+facts: {refund_days: 14}
+keywords:
+  en: [refund, money back, real-money, purchase, unused]
+  de: [erstattung, rückerstattung, geld zurück, kauf, unbenutzt]
+  fr: [remboursement, argent, achat, inutilisé]
+  nl: [terugbetaling, restitutie, geld terug, aankoop, ongebruikt]
+title:
+  en: Refund policy
+  de: Erstattungsrichtlinie
+  fr: Politique de remboursement
+  nl: Terugbetalingsbeleid
+body:
+  en: |
+    Real-money purchases can be refunded within {refund_days} days if the item is unused. Refunds are handled by the billing team through the platform store.
+  de: |
+    Käufe mit echtem Geld können innerhalb von {refund_days} Tagen erstattet werden, wenn der Gegenstand unbenutzt ist. Erstattungen bearbeitet das Abrechnungsteam über den Plattform-Store.
+  fr: |
+    Les achats en argent réel peuvent être remboursés dans un délai de {refund_days} jours si l'objet est inutilisé. Les remboursements sont traités par l'équipe de facturation via la boutique de la plateforme.
+  nl: |
+    Aankopen met echt geld kunnen binnen {refund_days} dagen worden terugbetaald als het voorwerp ongebruikt is. Terugbetalingen worden afgehandeld door het factuurteam via de winkel van het platform.

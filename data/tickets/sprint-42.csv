@@ -1,0 +1,9 @@
+id,title,description,systems,player_impact
+LOD-201,Fix Dragon Forge crash on console,Null reference when the forge UI opens with an empty recipe slot,crafting;console,The game no longer crashes on console when you open the Dragon Forge.
+LOD-202,Ranger bow damage rebalance,Reduce longbow base damage by 8 percent and raise draw speed,classes,Ranger longbow damage is reduced by 8 percent and the bow draws faster.
+LOD-203,Daily reward region fix,Daily reward timer used server time instead of the player region,rewards,Daily rewards now reset at midnight in your own region.
+LOD-204,Refactor inventory cache,Internal cleanup of the inventory cache layer,inventory,internal
+LOD-205,Matchmaking queue tweak,Adjust matchmaking weights for party size,matchmaking,TBD
+LOD-206,Frostfall dungeon loot table,Add Frostwing feathers to the ice dungeon loot table,events,The Frostfall ice dungeon can now drop Frostwing feathers.
+LOD-207,Gift limit raised,Raise daily gifting limit from 3 to 5 gifts,social,You can now send up to 5 gifts per day to friends.
+LOD-208,Crash reporter upload,Send crash dumps in background,stability,Fewer stalls

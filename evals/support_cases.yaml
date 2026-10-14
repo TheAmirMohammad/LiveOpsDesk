@@ -1,0 +1,29 @@
+# Hand-written support questions with expected outcome.
+# expect: doc (expected top source doc_id or null), status, escalate, reason (optional),
+# contains (substrings the answer must include), absent (substrings it must not include).
+# The rules and threshold were tuned while writing this set: it is a regression gate, not a
+# held-out quality measurement.
+- {id: s01, q: "Is the Frostfall festival running?", as_of: 2026-12-01, expect: {doc: event-frostfall, status: answered, escalate: false}}
+- {id: s02, q: "Is Ember Rush still on?", as_of: 2026-12-01, expect: {doc: event-ember-rush, status: expired, escalate: false, contains: ["ended"]}}
+- {id: s03, q: "Läuft Ember Rush noch?", as_of: 2026-12-01, expect: {doc: event-ember-rush, status: expired, escalate: false, lang: de}}
+- {id: s04, q: "Ember Rush est-il actif ?", as_of: 2026-11-18, expect: {lang: fr, doc: event-ember-rush, status: answered, escalate: false}}
+- {id: s05, q: "Wanneer begint Frostfall?", as_of: 2026-11-20, expect: {doc: event-frostfall, status: upcoming, escalate: false}}
+- {id: s06, q: "How much compensation do we get for an outage?", as_of: 2026-11-15, expect: {doc: policy-compensation-v2, status: answered, escalate: true, reason: compensation_request, contains: ["150"]}}
+- {id: s07, q: "How much compensation for an outage?", as_of: 2026-06-15, expect: {doc: policy-compensation-v1, status: answered, escalate: true, reason: compensation_request}}
+- {id: s08, q: "My account was hacked, help", as_of: 2026-11-15, expect: {doc: null, status: escalated, escalate: true, reason: account_security}}
+- {id: s09, q: "Mein Konto wurde gehackt", as_of: 2026-11-15, expect: {doc: null, status: escalated, escalate: true, reason: account_security}}
+- {id: s10, q: "I want a refund for my purchase", as_of: 2026-11-15, expect: {doc: null, status: escalated, escalate: true, reason: billing}}
+- {id: s11, q: "Je veux un remboursement", as_of: 2026-11-15, expect: {doc: null, status: escalated, escalate: true, reason: billing}}
+- {id: s12, q: "This game is garbage, worst support ever!!!", as_of: 2026-11-15, expect: {doc: null, status: escalated, escalate: true, reason: upset}}
+- {id: s13, q: "Does the game crash on console in the Dragon Forge?", as_of: 2026-10-25, expect: {doc: ki-101-dragon-forge-crash, status: answered, escalate: false}}
+- {id: s14, q: "Is crossplay supported between PC and console?", as_of: 2026-11-15, expect: {doc: faq-crossplay, status: answered, escalate: false}}
+- {id: s15, q: "How do cloud saves work?", as_of: 2026-11-15, expect: {doc: faq-cloud-saves, status: answered, escalate: false}}
+- {id: s16, q: "Kan ik cadeaus sturen naar vrienden?", as_of: 2026-11-15, expect: {lang: nl, doc: faq-gifting, status: answered, escalate: false}}
+- {id: s17, q: "When is the next maintenance?", as_of: 2026-11-15, expect: {doc: faq-maintenance, status: answered, escalate: false}}
+- {id: s18, q: "What is in patch 3.4?", as_of: 2026-11-15, expect: {doc: patch-3.4, status: answered, escalate: false}}
+- {id: s19, q: "Daily reward not resetting in my region", as_of: 2026-11-15, expect: {doc: ki-102-daily-reward-region, status: answered, escalate: false}}
+- {id: s20, q: "What is the best pizza topping?", as_of: 2026-11-15, expect: {doc: null, status: escalated, escalate: true, reason: low_confidence}}
+- {id: s21, q: "Where is my item?", as_of: 2026-11-15, player_id: P-1001, expect: {status: answered, escalate: false, used_account: true}}
+- {id: s22, q: "Wo ist mein Artikel?", as_of: 2026-11-15, player_id: P-1002, expect: {status: answered, escalate: false, used_account: true}}
+- {id: s23, q: "My email is ada@example.com, is crossplay supported?", as_of: 2026-11-15, expect: {doc: faq-crossplay, status: answered, escalate: false, absent: ["ada@example.com"]}}
+- {id: s24, q: "Is the Frostfall festival running?", as_of: 2026-12-10, expect: {doc: event-frostfall, status: expired, escalate: false}}

@@ -1,0 +1,13 @@
+# Patch-note claim checks. Each case: tickets file + notes text; expected unmapped sentence count.
+- id: p01
+  notes: "The game no longer crashes on console when you open the Dragon Forge. You can now send up to 5 gifts per day to friends."
+  expect_unmapped: 0
+- id: p02
+  notes: "Ranger longbow damage is reduced by 8 percent. All players receive 500 free Embers."
+  expect_unmapped: 1
+- id: p03
+  notes: "New mount system with flying horses. Daily rewards now reset at midnight in your own region."
+  expect_unmapped: 1
+- id: p04
+  notes: "The Frostfall ice dungeon can now drop Frostwing feathers. Matchmaking is twice as fast."
+  expect_unmapped: 1

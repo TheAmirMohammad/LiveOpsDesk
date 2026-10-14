@@ -1,0 +1,7 @@
+apiVersion: 1
+providers:
+  - name: liveops
+    folder: LiveOps Desk
+    type: file
+    options:
+      path: /var/lib/grafana/dashboards
